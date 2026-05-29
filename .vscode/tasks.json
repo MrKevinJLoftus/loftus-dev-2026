@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "dev:api",
+      "type": "npm",
+      "script": "dev",
+      "path": "loftus-dev-api",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "node",
+        "pattern": {
+          "regexp": "^.*$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".",
+          "endsPattern": "API listening on port"
+        }
+      }
+    },
+    {
+      "label": "dev:ui",
+      "type": "npm",
+      "script": "start",
+      "path": "loftus-dev-ui",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "typescript",
+        "pattern": "$tsc",
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".",
+          "endsPattern": "bundle generation complete"
+        }
+      }
+    },
+    {
+      "label": "test:ui",
+      "type": "npm",
+      "script": "test",
+      "path": "loftus-dev-ui",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "typescript",
+        "pattern": "$tsc",
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".",
+          "endsPattern": "bundle generation complete"
+        }
+      }
+    },
+    {
+      "label": "build:ui",
+      "type": "npm",
+      "script": "build:ui",
+      "path": ".",
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "build:all",
+      "type": "npm",
+      "script": "build",
+      "path": ".",
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}

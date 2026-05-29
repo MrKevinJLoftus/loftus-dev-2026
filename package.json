@@ -1,0 +1,21 @@
+{
+  "name": "loftus-dev",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "loftus-dev-ui",
+    "loftus-dev-api"
+  ],
+  "engines": {
+    "node": "22.x",
+    "npm": "10.x"
+  },
+  "scripts": {
+    "start": "npm start -w loftus-dev-api",
+    "build": "npm run build -w loftus-dev-ui",
+    "build:ui": "npm run build -w loftus-dev-ui",
+    "dev:ui": "npm start -w loftus-dev-ui",
+    "dev:api": "npm run dev -w loftus-dev-api",
+    "heroku-postbuild": "npm install --include=dev && npm run build"
+  }
+}

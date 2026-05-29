@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "loftus-dev (root)",
+      "path": "."
+    },
+    {
+      "name": "loftus-dev-ui",
+      "path": "loftus-dev-ui"
+    },
+    {
+      "name": "loftus-dev-api",
+      "path": "loftus-dev-api"
+    }
+  ],
+  "settings": {}
+}

@@ -1,0 +1,14 @@
+{
+  "name": "loftus-dev-api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "heroku-postbuild": "npm install --include=dev --prefix ../loftus-dev-ui && npm run build --prefix ../loftus-dev-ui"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
